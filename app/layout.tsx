@@ -2,7 +2,7 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Nexus-3D',
+  title: 'Sandokan3D',
   description: 'Stampe 3D di Alta Qualità & Prototipazione',
 }
 
