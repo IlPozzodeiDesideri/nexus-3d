@@ -74,7 +74,7 @@ export default function AdminPage() {
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault()
-    if (username === 'admin' && password === 'Alessandro') {
+    if (username === 'admin' && password === 'Barbie1976$') {
       setIsAuthenticated(true)
       setError('')
     } else {
